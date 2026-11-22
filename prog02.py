@@ -1,2 +1,2 @@
 message = "Around the world!"
-print (message)
+print(message)
