@@ -1,19 +1,16 @@
-s = "hello"
-y = "abcdefg"
-n = len(s + y)
-print(n)
+def change_num(a, b):
+    a = 1
+    b = 2
+    print(a, b)
+x = 3
+y = 4
+print(x, y)
+change_num(x, y)
+print(x, y)
 
-num = {1, 2, 3, 4, 5}
-info = ("markusator", "TSU", 25)
-if "markusator" in info:
-    print(info)
-else:
-    print("Недействительно")
-j = max(num)
-print(j)
-
-lang = {"Python": "Гвидо Р.",
-        "C#": "Андерс Х.",
-        "Java": "Джеймс Г.",
-        "C++": "Бьёрн С."}
-print("Создателем языка Java является", lang["Java"])
+def double_num(x):
+    x *= 2
+    print(x)
+x = 3
+double_num(x)
+print(x)
